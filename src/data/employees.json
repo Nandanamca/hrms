@@ -1,0 +1,7 @@
+[
+  { "id": "SJC001", "name": "Dr. Arun Kumar", "dept": "CSE", "designation": "Professor", "status": "Active" },
+  { "id": "SJC002", "name": "Ms. Priya Das", "dept": "ECE", "designation": "Asst. Professor", "status": "On Leave" },
+  { "id": "SJC003", "name": "Mr. John Sony", "dept": "ME", "designation": "Lab Instructor", "status": "Active" },
+  { "id": "SJC004", "name": "Dr. Elizabeth", "dept": "CE", "designation": "HOD", "status": "Active" },
+  { "id": "SJC005", "name": "Mr. Rahul Raj", "dept": "IT", "designation": "Asst. Professor", "status": "On Leave" }
+]

@@ -1,0 +1,13 @@
+.table-container {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { padding: 12px; border-bottom: 2px solid #eee; color: #666; font-size: 14px; }
+td { padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+.badge { padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+.active { background: #e6fffa; color: #2c7a7b; }
+.on-leave { background: #fff5f5; color: #c53030; }
